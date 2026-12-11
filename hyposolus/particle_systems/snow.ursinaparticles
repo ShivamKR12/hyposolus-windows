@@ -1,0 +1,43 @@
+if __name__ == '__main__':
+    from ursina import *
+    from ursina.prefabs.particle_system import ParticleSystem, ParticleSystemContainer
+    from ursina.shaders import matcap_shader
+    app = Ursina()
+
+# mesh_importer.imported_meshes['coin'] = Cylinder(direction=(0,0,1), height=.1)
+
+S = 5
+spawn_points = [Vec3(*[random.uniform(-S,S) for _ in range(3)]) for i in range(30)]
+print(spawn_points)
+particle_system_container = ParticleSystemContainer((
+    ParticleSystem(
+        # scale=.75 * .5,
+        start_size=0,
+        end_size=.05,
+        size_curve=curve.linear_boomerang,
+        speed=1,
+        # speed_curve=curve.out_circ,
+        lifetime=6,
+        direction_randomness=Vec3(0,360,0),
+        # spin=Vec3(0,15,0) * 10,
+        # spin_curve=curve.linear,
+        mesh='diamond',
+        start_color = (color.white, color.white),
+        # end_color = (color.light_gray, color.light_gray),
+        # color_curve=curve.out_expo,
+        num_particles=10,
+        spawn_type = 'random',
+        world_space=True,
+        name='snow',
+        spawn_interval=.2,
+        # seed=0,
+        loop_every=4,
+        spawn_points=spawn_points,
+    ),
+))
+
+if __name__ == '__main__':
+    from ursina.prefabs.particle_system import ParticleSystemUI
+    ParticleSystemUI(Path(__file__), particle_system_container)
+    EditorCamera()
+    app.run()

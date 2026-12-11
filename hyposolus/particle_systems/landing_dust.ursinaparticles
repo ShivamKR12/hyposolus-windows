@@ -1,0 +1,37 @@
+if __name__ == '__main__':
+    from ursina import * 
+    from ursina.prefabs.particle_system import ParticleSystem, ParticleSystemContainer
+    from ursina.shaders import matcap_shader
+    app = Ursina()
+
+mesh_importer.imported_meshes['coin'] = Cylinder(direction=(0,0,1), height=.1)
+
+    
+particle_system_container = ParticleSystemContainer((
+    ParticleSystem(
+        scale=.75 * .5,
+        end_size = Vec3(0),
+        size_curve=curve.linear,
+        speed=4,
+        speed_curve=curve.out_circ,
+        lifetime=.75,
+        direction_randomness=Vec3(0,360,0),
+        spin=Vec3(0,15,0) * 10,
+        # spin_curve=curve.linear,
+        mesh='icosphere',
+        start_color = (color.white, color.white),
+        end_color = (color.light_gray, color.light_gray),
+        color_curve=curve.out_expo,
+        num_particles=10,
+        spawn_type = 'burst',
+        name='landing_dust', 
+        # spawn_interval
+        seed=0,
+    ),
+))
+
+if __name__ == '__main__':
+    from ursina.prefabs.particle_system import ParticleSystemUI
+    ParticleSystemUI(Path(__file__), particle_system_container)
+    EditorCamera()
+    app.run()

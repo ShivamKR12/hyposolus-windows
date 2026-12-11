@@ -1,0 +1,35 @@
+if __name__ == '__main__':
+    from ursina import *
+    from ursina.prefabs.particle_system import ParticleSystem, ParticleSystemContainer
+    from ursina.shaders import matcap_shader
+    app = Ursina()
+
+
+particle_system_container = ParticleSystemContainer((
+    ParticleSystem(
+        start_size=Vec3(0),
+        end_size=Vec3(1),
+        size_curve=curve.combine(curve.linear, curve.reverse(curve.in_expo), .33),
+        # speed=.5,
+        lifetime=.2*2,
+        auto_play=False,
+        direction_randomness=Vec3(0,0,360),
+        move_directions='up',
+        mesh='cube',
+        start_color = [hsv(200+(i*10),.1-((i*.1)),1) for i in range(12+2)],
+        end_color = [hsv(200+20+(i*10),.1,1-(i*.15)) for i in range(12+2)],
+        color_curve=curve.linear,
+        # color_sample_function='sequential',
+        num_particles=0,
+        spawn_points = [v for v in Circle(radius=1).vertices][::-1],
+        spawn_type = 'sequential',
+        spawn_interval=.0125,
+        name='unlock', seed=2,
+    ),
+))
+
+if __name__ == '__main__':
+    from ursina.prefabs.particle_system import ParticleSystemUI
+    ParticleSystemUI(Path(__file__), particle_system_container)
+    EditorCamera()
+    app.run()

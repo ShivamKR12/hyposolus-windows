@@ -1,0 +1,63 @@
+{
+    "version": 0,
+    "unlocked_spells": [
+        "MistSlash",
+        "Kusanagi"
+    ],
+    "equipped_spells": [
+        "MistSlash",
+        "Kusanagi",
+        null,
+        null,
+        null,
+        null,
+        null
+    ],
+    "spell_loadouts": [
+        [
+            "MistSlash",
+            "Kusanagi",
+            null,
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            "SandShield",
+            "Reflect",
+            "DarkPact",
+            "CrystalShield",
+            "Brace",
+            "HealingBurst",
+            "Slide"
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+        ],
+        [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+        ]
+    ]
+}

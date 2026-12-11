@@ -1,0 +1,16 @@
+class;position;scale;shader;texture;points;collider_type;model;collider;class_to_spawn;color
+PokeShape;Vec3(2.01903, 0, -0.266447);Vec3(4.65047, 4.65047, 4.65047);'lit_with_shadows_shader';'grass';[Vec3(-1.35453, 0, -2.79016), Vec3(-0.110577, 0, -2.86386), Vec3(-0.0890992, 0, -4.48869), Vec3(1.06926, 0, -4.71396), Vec3(2.40109, 0, -3.72488), Vec3(4.79829, 0, -1.27323), Vec3(2.9497, 0, 0.345407), Vec3(2.73193, 0, 1.69493), Vec3(2.24154, 0, 3.32417), Vec3(0.271196, 0.00000106916, 4.07972), Vec3(-1.42824, 0.00000205579, 3.76192), Vec3(-3.83939, 0.00000398333, 4.2986), Vec3(-5.79451, 0.00000370294, 2.68206), Vec3(-9.84954, 0.00000359491, 2.43827), Vec3(-11.2188, 0.00000354648, 1.66384), Vec3(-12.1877, 0.0000034757, 0.222199), Vec3(-12.6963, 0.00000333041, -2.59392), Vec3(-12.5052, 0.00000328012, -3.73831), Vec3(-11.0964, 0.00000327267, -3.64857), Vec3(-9.69818, 0.00000336207, -1.11404), Vec3(-6.32497, 0.00000339188, 0.11275), Vec3(-4.34338, 0.00000292994, -0.835727), Vec3(-3.98318, 0.00000201911, -2.86613), Vec3(-3.54291, 0.00000116229, -3.58877), Vec3(-2.49543, 0, -3.66987)];'mesh';;;;
+WhiteCube;Vec3(-0.424236, 1.01874, -0.693631);Vec3(1, 1.97266, 1);'lit_with_shadows_shader';'white_cube';;'None';'cube';'box';;
+WhiteCube;Vec3(-13.6961, 1.97084, -7.58591);Vec3(1.7998, 5.45458, 1.7998);'lit_with_shadows_shader';'white_cube';;'None';'cube';'box';;
+WhiteCube;Vec3(1.17204, 1.97084, -13.4591);Vec3(1.7998, 5.45458, 1.7998);'lit_with_shadows_shader';'white_cube';;'None';'cube';'box';;
+WhiteCube;Vec3(13.1123, 1.97084, -13.9941);Vec3(1.7998, 5.45458, 1.7998);'lit_with_shadows_shader';'white_cube';;'None';'cube';'box';;
+WhiteCube;Vec3(18.4455, 1.97084, -8.92937);Vec3(1.7998, 5.45458, 1.7998);'lit_with_shadows_shader';'white_cube';;'None';'cube';'box';;
+WhiteCube;Vec3(-5.76852, 1.97084, -10.3763);Vec3(1.7998, 5.45458, 1.7998);'lit_with_shadows_shader';'white_cube';;'None';'cube';'box';;
+ClassSpawner;Vec3(-13.983, 0.85608, 8.78044);;'lit_with_shadows_shader';;;'None';'wireframe_cube';;'FirstPersonController';
+WhiteCube;Vec3(6.28464, 1.97084, -3.65796);Vec3(1.7998, 5.45458, 1.7998);'lit_with_shadows_shader';'white_cube';;'None';'cube';'box';;
+ClassSpawner;Vec3(6.06384, 0.85615, 3.22013);;'lit_with_shadows_shader';;;'None';'wireframe_cube';;'Enemy';'#aa0000ff'
+ClassSpawner;Vec3(14.7405, 0.856156, -8.10464);;'lit_with_shadows_shader';;;'None';'wireframe_cube';;'Enemy';'#aa0000ff'
+ClassSpawner;Vec3(13.8114, 0.856156, -10.2223);;'lit_with_shadows_shader';;;'None';'wireframe_cube';;'Enemy';'#aa0000ff'
+ClassSpawner;Vec3(-1.58991, 0.856156, -9.69735);;'lit_with_shadows_shader';;;'None';'wireframe_cube';;'Enemy';'#aa0000ff'
+ClassSpawner;Vec3(-3.65715, 0.856156, -7.48226);;'lit_with_shadows_shader';;;'None';'wireframe_cube';;'Enemy';'#aa0000ff'
+ClassSpawner;Vec3(-0.868802, 0.856156, -7.14093);;'lit_with_shadows_shader';;;'None';'wireframe_cube';;'Enemy';'#aa0000ff'

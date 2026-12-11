@@ -1,0 +1,183 @@
+elements: crystal, sand, sky, sun, dark
+shapes: mirror, cross, pyramid, sphere, star, sword, line
+mana: low, high
+cast time:  instant, medium, long(active while casting, can't move)
+
+(5e * 6s * 2p) + 4 = 64
+murals:
+    crystal:    they protected the holy crystal, and it protected them
+    sand:       desert environment (brace, dull_blade, slide, sand shield, sky absorb, )
+    sky:        sky with, rain, lightning, clouds, blue sky
+    sun:        high key mural with paring at alter/something unseen/angel  (kusanagi, blind, healing burst, curse)
+    dark:       demon in shadow (dark pact, shadow)
+
+mirror magic (self cast protection shields)
+  reflect (crystal)
+  sand shield (sand)
+  reflect some damage, and heal for each incoming attack (sky/storm)
+  blind, make enemies miss the next n attacks (sun)
+  devil pact, limit incoming damage to some % (dark)
+
+cross magic (self cast heals and shields)
+  crystal shield (crystal)
+  temp increase max health (sand)
+  heal over time (sky/storm)
+  heal burst (sun)
+  drain health (dark)
+
+pyramid magic (low radius spell)
+  mana strike (crystal)
+  pyramid (sand)
+  lightning strike (sky/storm)
+  mana gain (sun)
+  mana drain (dark)
+  do % damage of max health
+
+sphere magic (aoe damage around self, slow)
+  crystal ball (crystal)
+  sand prison (sand) (gaara lol)
+  lightning sphere (sky/storm)
+  sun circle (sun)
+  black sphere (dark)
+
+star magic (elite? weird spells with combos. buff attacks of same element?)
+  crystal pillar (crystal)
+  sandstorm, earthquake (sand)
+  sky/stormfall (sky/storm)
+  star blast (sun)
+  dark matter strike (dark)
+
+sword magic (enchant sword)
+  (crystal)
+  (sand)
+  (sky/storm)
+  (sun)
+  (dark)
+
+line/arrow magic (speed boosts)
+  air walk (crystal)
+  slide (sand)
+  dash (sky/storm)
+  sprint (sun)
+  shadow step (teleport back after some time) (dark)
+
+potion to get xp every time you get hit
+
+elements:
+    crystal
+    sand
+    sky/storm
+    sun
+    dark
+
+crystal crystallizes sand
+sand grounds the sky/storm
+sky/storm covers the sun
+sun illuminates dark
+dark shatters crystal
+
+dark can't exist without light
+sun gets covered by clouds
+earth(sand) leads lightning(sky/storm)
+sand gets ordered by crystal. crystal is born from earth, feeds on it
+crystal is corrupted by dark/evil
+
+concept:
+    make a unique build for each area/boss
+    grinding is fun
+    really hard late game bosses available early
+    floating desert islands based?
+
+story:
+    during an expedition you get locked in the time prison
+    long after, you get released, but you're the last of your kind the world as you knew it is long gone
+    all that remains, is the ruins from your great civilization, and the evils that brought it to ruin
+
+    as you're locked in the time prison, each time you move, you can see the time moving fast on the outside.
+    and when you've solved the puzzle to unlock it, too much time have passed
+
+goals:
+    get to the next area (visible)
+    unlock all the teleportation spots
+    discover unseen truths
+    learn new magic
+    vanquish all the evil from this world
+
+progression:
+    level structure: metroidvania
+    use elementally enchanted sword to break specific doors, to progress
+    level up character by getting xp from killing monsters. (xp is their souls)
+    collect materials/items and use them to upgrade your spells (max level 10)
+    unlock the ghosts of ancient crumbled structures
+
+leveling:
+    spend xp to level up either player character or a spell
+    for each player level, choose to get one more hp or one more mana. you can change this at will at build changing spots
+    spells have 3 or 5 levels?
+
+movement abilities:
+    teleport to crystal, like an extended blink or grappling hook. must be aimed. (to the spirits of your decendants)
+    teleport on map (to special crystals)
+    air walk    (tech)
+    flying
+    high jump
+    walk on walls, like magnet boots
+
+highlights/twists:
+    time moves as you moves in time prison. sand dunes rise, crystals form
+
+    enter secret places:
+        mirror world
+        enter the red sphere by using the right combination of shields
+
+    delevel:
+        give up all your levels for something, but keep your abilities so you can farm faster.
+        xp is life energy you take from the enemies, now give it back to the broken world
+
+    max level secret:
+        lose control of your magic? destroy the world? turn into djinn/ghost?
+        see things from past and future, explaining the things you did/happened.
+
+    triangulate position on map:
+        in line world, discover the shape of the ancient structure buried in the sand of the desert
+
+    time prison rogue like mode:
+
+    element rooms:
+        at the end of a dungeon/world, get a spell of specific element. enter a room specific for that element.
+        when you get all spells of an element, unlock a secret in that room.
+
+
+
+music:
+    whispers from a distant star  - fractal dreamers
+    felys - final remix - onoken
+    while in time prison: jo blankenburg - history repeating
+
+
+game writing:
+    games are like poems, not like novels
+    exploration
+    environmental storytelling
+    don't tell, don't show, do it
+
+
+battles:
+    only vulnerable to one element
+    only vulnerable to physical
+    spend x amount of mana to break enemy shield
+    only vulnerable to retribution
+    can only be killed with burst damage
+    weak to small dot
+    all enemies must be killed at the same time
+
+kill: spheres
+sword/melee: shards
+on player getting hit/block: blocks
+on magic: crystals
+
+                kill:               melee:          on player hit:      on magic damage:
+lightning ->    cloud sphere        spark           static
+dark ->         shadow              ectoplasm
+sun ->          sphere of light     light shard     light cube          light crystal
+sand ->         sand                glass shard     clay cube           prism

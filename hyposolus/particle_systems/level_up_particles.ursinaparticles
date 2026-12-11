@@ -1,0 +1,76 @@
+if __name__ == '__main__':
+    from ursina import *
+    from ursina.prefabs.particle_system import ParticleSystem, ParticleSystemContainer
+    from ursina.shaders import matcap_shader
+    app = Ursina()
+
+particle_system_container = ParticleSystemContainer((
+    ParticleSystem(
+        scale=.35,
+        start_size = Vec3(.5,8,.5)* .5,
+        end_size = Vec3(0,16,0) * .5,
+        speed=12,
+        lifetime=1,
+        auto_play=False,
+        direction_randomness=Vec3(0,360,0),
+        move_directions='up',
+        mesh='diamond',
+        size_curve = curve.linear,
+        start_color = (color.hex('#ffffff'), color.hex('#ffffff')),  # cyan and magenta
+        end_color = (color.hex('#ffffff'), color.hex('#ffffff')),  # lime and magenta
+        color_curve=curve.linear,
+        num_particles=0,
+        spawn_points = [v.xzy for v in Circle(resolution=12, radius=2).vertices][::-1],
+        spawn_type = 'sequential',
+        spawn_interval=.05,
+        name='heal', seed=0,
+    )
+    ,
+    ParticleSystem(
+        scale=.5,
+        start_size = Vec3(1,8,1)* .5,
+        end_size = Vec3(0,16,0) * .5,
+        speed=6,
+        lifetime=1,
+        auto_play=False,
+        direction_randomness=Vec3(0,360,0),
+        move_directions='up',
+        mesh='diamond',
+        size_curve = curve.linear,
+        start_color = (color.hex('#dae152'), color.hex('#fbd6f7')),  # cyan and magenta
+        end_color = (color.hex('#ffae00'), color.hex('#FF00FF')),  # lime and magenta
+        color_curve=curve.linear,
+        num_particles=0,
+        spawn_points = [v.xzy for v in Circle(resolution=12, radius=3).vertices][::-1],
+        spawn_type = 'sequential',
+        spawn_interval=.05,
+        delay=.25,
+        name='heal', seed=0,
+    )
+    ,
+    ParticleSystem(scale=(.5,.5,.5),
+        speed=1,
+        lifetime=1,
+        auto_play=False,
+        direction_randomness=Vec3(360,360,360),
+        move_directions='up',
+        mesh='icosphere',
+        start_size=.5,
+        end_size=0,
+        size_curve = curve.out_expo,
+        start_color = color.hex('#00FFFF'),  # cyan
+        end_color = color.hex('#0000FF'),  # blue
+        color_curve=curve.linear,
+        num_particles=0,
+        spawn_points = [v.xzy for v in Circle(radius=3).vertices][::-1],
+        spawn_type = 'random',
+        spawn_interval=.0125,
+        name='heal_dust', seed=0,
+    )
+))
+
+if __name__ == '__main__':
+    from ursina.prefabs.particle_system import ParticleSystemUI
+    ParticleSystemUI(Path(__file__), particle_system_container)
+    EditorCamera()
+    app.run()

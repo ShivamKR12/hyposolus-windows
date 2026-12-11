@@ -1,0 +1,8 @@
+character controller, combat damage numbers, spellbar and spell casting.
+making a level editor. reusing using old voxel editor. irregular grid idea. heightmap
+making a level editor part 2. irregular grid implemented, tileset changing, fill, raise surface. place items
+adding buildings. show: tileset in blender. add wall for each side of cube. pattern matching
+arena crsytals. it's easier to make combat on flat terrain because you don't have do pathfiding. use simpler tileset. make blender tool to add detail.
+first levels: starting cave, smol level, added level rotation, hub level, door
+making music in beepbox
+

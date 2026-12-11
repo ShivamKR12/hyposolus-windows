@@ -1,0 +1,54 @@
+if __name__ == '__main__':
+    from ursina import * 
+    from ursina.prefabs.particle_system import ParticleSystem, ParticleSystemContainer
+    from ursina.shaders import matcap_shader
+    app = Ursina()
+
+mesh_importer.imported_meshes['coin'] = Cylinder(direction=(0,0,1), height=.1)
+
+    
+particle_system_container = ParticleSystemContainer((
+    ParticleSystem(
+        end_size = Vec3(0),
+        size_curve=curve.linear,
+        speed=4,
+        speed_curve=curve.out_circ,
+        lifetime=1,
+        direction_randomness=Vec3(0,360,0),
+        spin=Vec3(0,15,0) * 10,
+        # spin_curve=curve.linear,
+        mesh='icosphere',
+        start_color=(color.gray, color.white),
+        end_color=(hsv(300,.7,.3), hsv(320,.8,.3), hsv(300-20,.7,.3), hsv(300-40,.7,.3)),
+        color_curve=curve.out_expo,
+        num_particles=10,
+        spawn_interval=.01,
+        bounce=2,
+        bounce_curve=curve.combine(curve.out_circ, curve.reverse(curve.out_expo), .9),
+        spawn_type='burst',
+        delay=.5,
+        name='death_particles', seed=0,
+    ),
+    ParticleSystem(
+        scale=1.5, 
+        speed=1, 
+        lifetime=.4, 
+        num_particles=6, 
+        direction_randomness=Vec3(360,360,360), 
+        move_directions='up', 
+        mesh=Cone(3, radius=.3), 
+        start_size=(1,1.5,1), 
+        end_size=0, 
+        size_curve=curve.linear, 
+        start_color=(color.white, ), 
+        end_color=(color.azure.tint(.5), color.cyan.tint(.5)), 
+        color_curve=curve.out_expo, 
+        name='loot_burst', 
+    ),
+))
+
+if __name__ == '__main__':
+    from ursina.prefabs.particle_system import ParticleSystemUI
+    ParticleSystemUI(Path(__file__), particle_system_container)
+    EditorCamera()
+    app.run()
